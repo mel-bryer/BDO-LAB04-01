@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitVibe Studio — Wireframe Build</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrap">
+      <div class="logo">NihonGo</div>
+      <nav class="nav" aria-label="Primary path select">
+        <a href="#home">Home</a>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Other trips</a>
+        <a href="#contact">Contact</a>
+        <button id="navToggle" aria-controls="navMobile" aria-expanded="false" >Menu</button>
+      </nav>
+    
+    <div id="navMobile" class="nav-mobile" hidden>
+      <a href="#home">Home</a>
+      <a href="#classes">Classes</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#contact">Contact</a>
+    </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Welcome to NihonGo</h1>
+        <p>We offer a wide variety of travel packages to Japan during the beautiful cherry blossom season. Our blossom trips are carefully designed to give you the best experience, whether you want to stroll through stunning sakura-lined streets, visit famous cherry blossom viewing spots, or enjoy cultural activities that highlight the beauty of spring in Japan. It’s the perfect way to witness Japan’s breathtaking scenery and unique seasonal traditions.</p>
+        <button data-open="book">Book a tour</button>
+      </div>
+      <div class="hero-image" role="img" aria-label="People training in a fitness studio"><img class="img" src="./img/fuji2.jpg" alt="Fuji cherry blossom festival"></div>
+    </section>
+
+    <section id="classes" class="section">
+      <h2>Popular Classes</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="img" role="img" aria-label="Sakuramachi Jinya placeholder"><img src="./img/sakuramachi_Jinya_Mooka.webp" alt="sakuramachi_Jinya_Mooka"></div>
+          <h3>Sakuramachi Jinya</h3>
+          <p>Hotel , Breakfast , traditional guide , Go on the Sakuramachi festival</p>
+          <p class="price">Due 4 day : price 700$ / person</p>
+          <button data-open="book">Reserve</button>
+        </article>
+        <article class="card">
+          <div class="img" role="img" aria-label="Meguro River placeholder"><img src="./img/Meguro_River.jpg" alt="Meguro_River"></div>
+          <h3>Meguro River</h3>
+          <p>Hotel , Breakfast , traditional guide</p>
+          <p class="price">Due 5 day : price 750$ / person</p>
+          <button data-open="book">Reserve</button>
+        </article>
+        <article class="card">
+          <div class="img" role="img" aria-label="Osaka Castle"><img src="./img/Osaka_Castle.jpg" alt="Osaka_Castle"></div>
+          <h3>Osaka Castle</h3>
+          <p>Hotel , Breakfast , traditional guide , visit old castle</p>
+          <p class="price">Due 4 day : price 750$ / person</p>
+          <button data-open="book">Reserve</button>
+        </article>
+      </div>
+
+      <div class="slider-controls">
+        <button class="prev" aria-label="Previous" data-prev>‹</button>
+        <button class="next" aria-label="Next" data-next>›</button>
+        <div class="dots" role="tablist" aria-label="Choose slide">
+          <button role="tab" aria-selected="true" data-dot="0">•</button>
+          <button role="tab" aria-selected="false" data-dot="1">•</button>
+          <button role="tab" aria-selected="false" data-dot="2">•</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="trainers" class="section">
+      <h2>Other trips</h2>
+      <div class="about-wrap">
+        <div class="img" role="img" aria-label="Coach portrait placeholder"><img src="./img/Hirosaki_Castle.jpg" alt="Hirosaki_Castle"></div>
+        <p>We provide exciting travel experiences all year round, offering carefully curated trips for every season. Whether you’re seeking a sunny summer getaway, a cozy winter escape, a colorful autumn adventure, or a refreshing spring journey, our travel packages are designed to give you unforgettable moments no matter the time of year.</p>
+      </div>
+    </section>
+
+    <section class="faq section">
+      <h2>FAQ</h2>
+      <div class="acc">
+        <button class="acc-btn" aria-expanded="false" aria-controls="a1" id="q1">Do I need experience?</button>
+        <div class="acc-panel" id="a1" role="region" aria-labelledby="q1" hidden>
+          <p>No. this trips will give you extraordinary experience and expert guide</p>
+        </div>
+      </div>
+      <div class="acc">
+        <button class="acc-btn" aria-expanded="false" aria-controls="a2" id="q2">What should I bring?</button>
+        <div class="acc-panel" id="a2" role="region" aria-labelledby="q2" hidden>
+          <p>passport/visa, travel package, personal items</p>
+        </div>
+      </div>
+      <div class="acc">
+        <button class="acc-btn" aria-expanded="false" aria-controls="a3" id="q3">Is this trips already prepare for whole bruce?</button>
+        <div class="acc-panel" id="a3" role="region" aria-labelledby="q3" hidden>
+          <p>No, we just have only breakfast</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form novalidate aria-describedby="formErr">
+        <label>Name <input name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="4" minlength="20" required></textarea></label>
+        <p id="formErr" class="error" hidden>Please fix the errors above.</p>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year">2025</span> NihonGo</small>
+      <nav class="legal" aria-label="Legal">
+        <a href="#">Privacy</a> · <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog id="modal-book" aria-labelledby="bookTitle">
+    <form method="dialog" class="modal">
+      <h3 id="bookTitle">Book a tour</h3>
+      <label>Date <input type="date" required></label>
+      <label>Class
+        <select required>
+          <option>Sakuramachi Jinya</option>
+          <option>Meguro River</option>
+          <option>Osaka Castle</option>
+        </select>
+      </label>
+      <menu>
+        <button value="cancel">Cancel</button>
+        <button value="ok">Confirm</button>
+      </menu>
+      <p class="hint">TODO: add X at the top right corner to close the modal.</p>
+    </form>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
